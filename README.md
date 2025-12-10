@@ -64,22 +64,8 @@ Mon objectif : créer des solutions logicielles robustes, centrées sur l’exp�
 
 ---
 
-## ⚙️ Statistiques GitHub (optionnel si tu veux afficher ton activité)
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=VOTRE_NOM_GITHUB&show_icons=true&theme=default" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VOTRE_NOM_GITHUB&layout=compact&theme=default" height="150" />
-</p>
-
----
-
 ## 🌱 Actuellement
 - Développement d’une solution d’automatisation de gestion des courriers (React + Next.js + Spring Boot microservices)
 - Mise en place de templates dynamiques (YAML), génération PDF, signatures électroniques
 - Renforcement de mes compétences en architecture logicielle et DevOps
 
----
-
-## 🔍 Centres d’intérêt
-- Veille technologique, tendances du développement logiciel  
-- Lecture d’ouvrages techniques  
-- Expérimentation avec les architectures distribuées  
