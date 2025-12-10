@@ -20,7 +20,7 @@ Mon objectif : créer des solutions logicielles robustes, centrées sur l’exp�
 - Approches **Contract-First**, bonnes pratiques API, JWT, sécurité
 
 ### Frontend
-- **React 18 | Next.js | Tailwind CSS**
+- **React | Next.js | Tailwind CSS**
 - UI/UX dynamique, formulaires avancés, gestion d’état (Context API)
 - Intégration API & optimisation des performances
 
